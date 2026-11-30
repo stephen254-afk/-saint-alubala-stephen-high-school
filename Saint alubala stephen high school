@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saint Alubala Stephen High School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      color: #222;
+      background-color: #eef2f7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #003366, #0d8a4e);
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+      border-bottom: 5px solid #f5b014;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.7rem;
+    }
+
+    header .motto {
+      color: #f5b014;
+      font-weight: bold;
+      font-style: italic;
+      margin: 4px 0;
+    }
+
+    nav {
+      background-color: #002244;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 4px 8px;
+      font-weight: bold;
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background-color: #0d8a4e;
+    }
+
+    section {
+      background: white;
+      margin: 15px auto;
+      padding: 20px;
+      max-width: 800px;
+      border-radius: 8px;
+      border-left: 6px solid #0d8a4e;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #003366;
+      border-bottom: 2px solid #f5b014;
+      padding-bottom: 5px;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #0d8a4e;
+      margin-bottom: 5px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .photo-box {
+      background: #f9fbfd;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-box p {
+      margin: 8px;
+      font-weight: bold;
+      color: #003366;
+      font-size: 0.9rem;
+    }
+
+    .fee-box {
+      background-color: #f0fdf4;
+      border: 1px solid #86efac;
+      padding: 12px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      background-color: #002244;
+      color: white;
+      border-top: 4px solid #f5b014;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #f5b014;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SAINT ALUBALA STEPHEN HIGH SCHOOL</h1>
+    <p class="motto">Discipline, Knowledge and Excellence</p>
+    <p>Ikolomani, Kakamega County, Kenya</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#fees">Fee Payment</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>WELCOME TO OUR SCHOOL</h2>
+    <p><strong>Building Future Leaders Through Quality Education</strong></p>
+  </section>
+
+  <section id="about">
+    <h2>ABOUT OUR SCHOOL</h2>
+    <p>Saint Alubala Stephen High School is a fictional mixed boarding secondary school located in Ikolomani, Kakamega County. We are committed to discipline, academic excellence and the development of responsible future leaders.</p>
+  </section>
+
+  <section id="academics">
+    <h2>ACADEMICS</h2>
+    <h3>Sciences</h3>
+    <p>Mathematics, Biology, Chemistry and Physics.</p>
+
+    <h3>Languages</h3>
+    <p>English, Kiswahili, Literature and French.</p>
+
+    <h3>Humanities</h3>
+    <p>History, Geography and Religious Education.</p>
+
+    <h3>Technical Subjects</h3>
+    <p>Agriculture, Aviation, Power Mechanics, Electricity, Computer Studies and Business Studies.</p>
+  </section>
+
+  <section id="admissions">
+    <h2>ADMISSIONS</h2>
+    <p>We welcome students who wish to pursue quality education in a disciplined and supportive environment.</p>
+    <p><strong>School Type:</strong> Mixed Boarding<br>
+    <strong>Location:</strong> Ikolomani, Kakamega</p>
+  </section>
+
+  <section id="fees">
+    <h2>FEE PAYMENT METHOD</h2>
+    <div class="fee-box">
+      <p><strong>1. M-Pesa Paybill:</strong> 000000 (Sample Paybill)<br>
+      <strong>Account Number:</strong> Student Admission Number &amp; Name</p>
+    </div>
+    <div class="fee-box">
+      <p><strong>2. Bank Deposit:</strong> Saint Alubala Stephen High School<br>
+      <strong>Account Number:</strong> 0110000000000 (Sample Account)<br>
+      <strong>Reference:</strong> Student Full Name &amp; Admission Number</p>
+    </div>
+    <p><em>Note: Present the payment confirmation slip or M-Pesa message to the school administration for receipting.</em></p>
+  </section>
+
+  <section id="gallery">
+    <h2>SCHOOL GALLERY</h2>
+    <p>Our Facilities: School Administration, Modern Classrooms, Science Laboratory, School Library, Sports Facilities, Boarding Facilities.</p>
+    <p><em>(Note: These are sample/fictional placeholder photos for demonstration purposes.)</em></p>
+
+    <div class="gallery">
+      <div class="photo-box">
+        <img src="https://unsplash.com" alt="Pictures of the school">
+        <p>Pictures of the School</p>
+      </div>
+      <div class="photo-box">
+        <img src="https://unsplash.com" alt="Learners pictures">
+        <p>Learners Pictures</p>
+      </div>
+      <div class="photo-box">
+        <img src="https://unsplash.com" alt="Classroom pictures">
+        <p>Classroom Pictures</p>
+      </div>
+      <div class="photo-box">
+        <img src="https://unsplash.com" alt="Sports student pictures">
+        <p>Sports Student Pictures</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="values">
+    <h2>OUR CORE VALUES</h2>
+    <p><strong>Discipline:</strong> Building responsible students.</p>
+    <p><strong>Integrity:</strong> Promoting honesty and respect.</p>
+    <p><strong>Excellence:</strong> Striving for academic success.</p>
+  </section>
+
+  <section id="contact">
+    <h2>CONTACT US</h2>
+    <p><strong>Saint Alubala Stephen High School</strong><br>
+    Ikolomani, Kakamega County, Kenya<br>
+    Mixed Boarding Secondary School</p>
+    <p><strong>Contact the school administration for enquiries:</strong><br>
+    Phone / WhatsApp: <a href="tel:+254794789113">0794789113</a> or <a href="tel:+254748042070">0748042070</a></p>
+  </section>
+
+  <footer>
+    <p>Copyright &copy; 2026 Saint Alubala Stephen High School | Discipline, Knowledge and Excellence</p>
+    <p>Tel: <a href="tel:+254794789113">0794789113</a> / <a href="tel:+254748042070">0748042070</a></p>
+  </footer>
+
+</body>
+</html>
